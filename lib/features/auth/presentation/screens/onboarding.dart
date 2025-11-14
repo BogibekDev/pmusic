@@ -9,5 +9,6 @@ class OnboardingScreen extends StatefulWidget {
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
-  Widget build(BuildContext context) => const Scaffold(body: Center(child: Text('Onboarding')));
+  Widget build(BuildContext context) => const Scaffold(
+      body: Center(child: Text('Onboarding')));
 }
