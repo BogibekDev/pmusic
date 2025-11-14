@@ -3,19 +3,19 @@ description: "A simple music player app"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-
 version: 1.0.0+1
 
 environment:
   sdk: ^3.9.2
 
-
 dependencies:
   flutter:
     sdk: flutter
 
-
   cupertino_icons: ^1.0.8
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
   equatable: ^2.0.7
   flutter_bloc: ^9.1.1
   bloc: ^9.0.0
@@ -23,42 +23,31 @@ dependencies:
   dio: ^5.8.0+1
   keyboard_dismisser: ^3.0.0
   flutter_svg: ^2.2.0
+  shared_preferences: ^2.2.3
+  provider: ^6.1.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
-
   flutter_lints: ^5.0.0
 
-
+flutter_intl:
+    enabled: true
 flutter:
+    generate: true
 
-
-  uses-material-design: true
+    uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
-  assets:
-    - assets/
-    - assets/images/
-    - assets/icons/
+    assets:
+      - assets/
+      - assets/images/
+      - assets/icons/
 
-  # To add custom fonts to your application, add a fonts section here,
-  # in this "flutter" section. Each entry in this list should have a
-  # "family" key with the font family name, and a "fonts" key with a
-  # list giving the asset and other descriptors for the font. For
-  # example:
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
-  #       - asset: fonts/Schyler-Italic.ttf
-  #         style: italic
-  #   - family: Trajan Pro
-  #     fonts:
-  #       - asset: fonts/TrajanPro.ttf
-  #       - asset: fonts/TrajanPro_Bold.ttf
-  #         weight: 700
-  #
-  # For details regarding fonts from package dependencies,
-  # see https://flutter.dev/to/font-from-package
+    fonts:
+      - family: Urbanist
+        fonts:
+          - asset: assets/font/Urbanist-Bold.ttf
+          - asset: assets/font/Urbanist-Medium.ttf
+          - asset: assets/font/Urbanist-Regular.ttf
+          - asset: assets/font/Urbanist-SemiBold.ttf
