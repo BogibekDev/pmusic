@@ -13,7 +13,7 @@ final class AppTheme {
   static AppTheme? _instance;
 
   ThemeData get lightTheme => ThemeData(
-    // fontFamily: 'Inter',
+    fontFamily: 'Urbanist',
     useMaterial3: false,
     visualDensity: VisualDensity.standard,
     materialTapTargetSize: MaterialTapTargetSize.padded,
@@ -61,9 +61,9 @@ final class AppTheme {
     ),
     textTheme: TextTheme(
       headlineLarge: TextStyle(
-        fontSize: 46,
+        fontSize: 48,
         height: 1.22,
-        fontWeight: FontWeight.w500,
+        fontWeight: FontWeight.w700,
         color: _colors.black500,
         overflow: TextOverflow.ellipsis,
       ),
