@@ -1,6 +1,10 @@
 enum PlatformRoutes {
   splash('/'),
+  main('/main'),
   home('/home'),
+  downloads('/download'),
+  queue('/queue'),
+  player('/player'),
   onboarding('/onboarding'),
   unknownPage('/unknown-page');
 

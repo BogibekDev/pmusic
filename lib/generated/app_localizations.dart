@@ -104,11 +104,17 @@ abstract class AppLocalizations {
   /// **'pMusic'**
   String get appName;
 
-  /// No description provided for @welcome.
+  /// No description provided for @onboarding1.
   ///
   /// In uz, this message translates to:
-  /// **'Ilovaga xush kelibsiz'**
-  String get welcome;
+  /// **'Listen to the best music everyday with '**
+  String get onboarding1;
+
+  /// No description provided for @getStarted.
+  ///
+  /// In uz, this message translates to:
+  /// **'Get started'**
+  String get getStarted;
 }
 
 class _AppLocalizationsDelegate

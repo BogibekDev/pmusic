@@ -1,5 +1,7 @@
 {
   "@@locale": "uz",
   "appName":"pMusic",
-  "welcome": "Ilovaga xush kelibsiz"
+  "onboarding1":"Listen to the best music everyday with ",
+  "getStarted":"Get started"
+
 }

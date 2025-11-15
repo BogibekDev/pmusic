@@ -19,13 +19,13 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    Future.delayed(const Duration(seconds: 1)).then((_) {
+    Future.delayed(const Duration(seconds: 3)).then((_) {
       final isShown = AppCacheStorage.isOnboardingShown;
 
       if (!isShown)
         context.pushReplacement(PlatformRoutes.onboarding.route);
       else
-        context.pushReplacement(PlatformRoutes.home.route);
+        context.pushReplacement(PlatformRoutes.main.route);
     });
   }
 

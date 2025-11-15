@@ -6,6 +6,8 @@ import 'package:keyboard_dismisser/keyboard_dismisser.dart';
 import 'package:pmusic/core/localization_service/localization_service.dart';
 import 'package:pmusic/core/routes/platform/platform_route.dart';
 import 'package:pmusic/features/auth/presentation/bloc/auth_bloc.dart';
+import 'package:pmusic/features/song/data/repositories/audio_repository_impl.dart';
+import 'package:pmusic/features/song/presentation/bloc/audio_bloc.dart';
 import 'package:pmusic/generated/app_localizations.dart';
 import 'package:pmusic/shared/theme/app_theme.dart';
 import 'package:provider/provider.dart';
@@ -18,6 +20,7 @@ class PMusicApp extends StatefulWidget {
 }
 
 class _PMusicAppState extends State<PMusicApp> {
+
   @override
   Widget build(BuildContext context) {
     SystemChrome.setSystemUIOverlayStyle(
@@ -31,7 +34,10 @@ class _PMusicAppState extends State<PMusicApp> {
           final appLocale = context.watch<LocalizationService>();
 
           return MultiBlocProvider(
-            providers: [BlocProvider(create: (context) => AuthBloc())],
+            providers: [
+              BlocProvider(create: (context) => AuthBloc()),
+              BlocProvider(create: (context) => AudioBloc(AudioRepositoryImpl())),
+            ],
             child: KeyboardDismisser(
               child: MaterialApp(
                 debugShowCheckedModeBanner: false,

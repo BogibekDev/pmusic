@@ -23,6 +23,30 @@ final class PlatformRoute {
         arguments: arguments,
       ),
 
+      PlatformRoutes.main => fade(
+        route: routeName.route,
+        child: const MainScreen(),
+        arguments: arguments,
+      ),
+
+      PlatformRoutes.downloads => fade(
+        route: routeName.route,
+        child: const DownloadsScreen(),
+        arguments: arguments,
+      ),
+
+      PlatformRoutes.queue => fade(
+        route: routeName.route,
+        child: const QueueScreen(),
+        arguments: arguments,
+      ),
+
+      PlatformRoutes.player => fade(
+        route: routeName.route,
+        child: const PlayerScreen(),
+        arguments: arguments,
+      ),
+
       PlatformRoutes.onboarding => fade(
         route: routeName.route,
         child: const OnboardingScreen(),

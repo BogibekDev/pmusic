@@ -25,6 +25,12 @@ dependencies:
   flutter_svg: ^2.2.0
   shared_preferences: ^2.2.3
   provider: ^6.1.5
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+
+  just_audio: ^0.10.5
+  audio_service: ^0.18.18
+
 
 dev_dependencies:
   flutter_test:
@@ -43,6 +49,9 @@ flutter:
       - assets/
       - assets/images/
       - assets/icons/
+      - assets/resources/
+      - assets/resources/audio/
+      - assets/resources/cover/
 
     fonts:
       - family: Urbanist
