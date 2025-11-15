@@ -1,5 +1,4 @@
 package dev.bogibek.pmusic
 
-import io.flutter.embedding.android.FlutterActivity
-
-class MainActivity : FlutterActivity()
+import com.ryanheise.audioservice.AudioServiceActivity
+class MainActivity: AudioServiceActivity() {}

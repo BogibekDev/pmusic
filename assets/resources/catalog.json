@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t001",
+    "title": "Qaray olasanmi?",
+    "artist": "Ibrohim",
+    "duration": 237,
+    "audioUrl": "assets/resources/audio/first.mp3",
+    "coverUrl": "assets/resources/cover/ibrohim.jpg"
+  },
+  {
+    "id": "t002",
+    "title": "Oqqan daryo",
+    "artist": "Ibrohim",
+    "duration": 220,
+    "audioUrl": "assets/resources/audio/second.mp3",
+    "coverUrl": "assets/resources/cover/ibrohim.jpg"
+  },
+  {
+    "id": "t003",
+    "title": "mockingbird",
+    "artist": "Eminem",
+    "duration": 28,
+    "audioUrl": "assets/resources/audio/third.mp3",
+    "coverUrl": "assets/resources/cover/eminem.jpg"
+  }
+]
